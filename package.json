@@ -75,7 +75,7 @@
     "mysql2": "^3.24.2"
   },
   "optionalDependencies": {
-    "mongodb": "^6.21.0",
+    "mongodb": "^7.9.0",
     "pg": "^8.23.0",
     "sqlite3": "^6.0.1"
   },
